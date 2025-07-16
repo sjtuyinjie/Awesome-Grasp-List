@@ -5,6 +5,12 @@
 
 I'm an active open-source contributor interested on robotics and embodied AI, especially on reinforcement learning, dexterous manipulation, SLAM and arm plan and control. Welcome to follow me!
 
+
+## Contribute to this list
+
+We encourage you to add your grasp-related work to this list!You can 
+- **Submit a Pull Request to contribute new algorithms, configuration files, or improvements via Github [Pull Request](https://github.com/sjtuyinjie/Awesome-Grasp-List/pulls) to post your paper and code**
+
 ## 📝 Introduction
 
 **Dexterous grasping** is crucial for enabling robots to handle complex tasks that involve manipulating objects of varying shapes, sizes, and textures. The key challenge lies in achieving precise control over force and finger movements to adapt to dynamic environments, similar to how human hands work. This requires solving issues related to real-time adaptability, complex object interactions, and maintaining a stable grip without causing damage, making it one of the most technically challenging areas in robotics.
