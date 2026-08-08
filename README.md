@@ -141,6 +141,4 @@ If you know more open-source grasp-related work, please propose an issue to remi
 - [Awesome-Robot-Descriptions](https://github.com/robot-descriptions/awesome-robot-descriptions)
 - [awesome-legged-locomotion-learning](https://github.com/gaiyi7788/awesome-legged-locomotion-learning)
 
-## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sjtuyinjie/Awesome-Grasp-List&type=Timeline)](https://star-history.com/#Ashutosh00710/github-readme-activity-graph&Timeline)
