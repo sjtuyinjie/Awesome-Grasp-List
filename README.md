@@ -135,6 +135,7 @@ If you know more open-source grasp-related work, please propose an issue to remi
 - [awesome-SLAM](https://github.com/SilenceOverflow/Awesome-SLAM)
 - [awesome-SLAM-datasets](https://github.com/youngguncho/awesome-slam-datasets)
 - [Awesome-Implicit-NeRF-Robotics](https://github.com/zubair-irshad/Awesome-Implicit-NeRF-Robotics)
+- [awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 - [awesome-humanoid-learning](https://github.com/jonyzhang2023/awesome-humanoid-learning)
 - [awesome-isaac-gym](https://github.com/wangcongrobot/awesome-isaac-gym)
 - [Awesome-Quadrupedal-Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots)
